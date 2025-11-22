@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            color:orange;
+            background-color: blanchedalmond;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="myh1">Hello!!Nandini Heree....</h1>
+    <div id="mydiv">this is useless</div>
+    <table id="mytable" border="1"></table>
+</body>
+<script>
+    console.log("hello");
+    console.log(window);
+    let a=document.getElementById("myh1");
+    a.innerText="Nandini Here";//update
+    a.style.color="Purple";
+ 
+    let h2=document.createElement('h2');
+    h2.innerHTML="Welcome my channel";//add
+    h2.style.color="pink";
+    document.body.appendChild(h2);
+
+   let div= document.getElementById('mydiv');
+    document.body.removeChild(div);
+
+    for (let index = 1; index <=10; index++) {
+        let li=document.createElement('li');
+        li.innerHTML=index;
+        document.body.appendChild(li);
+        
+    }
+    
+    const table=document.getElementById('mytable')
+    for (let index = 1; index <=10; index++) {
+        let tr=document.createElement('tr');
+         let td=document.createElement('td');
+        td.innerHTML=index;
+        tr.appendChild(td);
+        table.appendChild(tr);
+        
+    }
+
+    
+    
+    
+    
+
+
+
+
+    
+</script>
+</html>
